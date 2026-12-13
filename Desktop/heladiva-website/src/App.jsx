@@ -7,9 +7,9 @@ import heroImage from './assets/hero-image.png';
 
 function PublicationCard({ title, description }) {
   return (
-    <article className="publication-card">
+    <article className="publication-card"> 
       <div className="publication-image">
-        <span>Book Cover</span>
+        <span>Book Cover 2</span>
       </div>
 
       <div className="publication-info">
