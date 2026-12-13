@@ -1,0 +1,8 @@
+[user]
+	name = devithara30025
+	email = 135824102+devithara30025@users.noreply.github.com
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
