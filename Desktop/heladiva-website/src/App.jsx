@@ -135,7 +135,7 @@ function App() {
               <h2>FEATURED</h2>
 
               <div className="publications-subheading">
-                <h3>Best Selling</h3>
+                <h3>Our Products</h3>
 
                 <a href="#all-books" className="view-all-link">
                   View all books
